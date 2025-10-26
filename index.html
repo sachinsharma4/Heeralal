@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HEERALAL - Aspiring Social Worker & Educator</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Use Inter font -->
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* Light gray background */
+        }
+        .section-card {
+            background-color: white;
+            padding: 1.5rem;
+            border-radius: 0.75rem; /* rounded-xl */
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+        }
+        .primary-color {
+            color: #0d9488; /* Teal 600 */
+        }
+        .primary-bg {
+            background-color: #0d9488;
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased">
+
+    <!-- Main Container (Responsive Padding) -->
+    <div class="max-w-4xl mx-auto p-4 sm:p-6 lg:p-8">
+
+        <!-- Header: Name and Goal -->
+        <header class="text-center mb-10 p-6 bg-gray-900 text-white rounded-xl shadow-lg">
+            <h1 class="text-4xl sm:text-5xl font-extrabold tracking-tight mb-2">HEERALAL</h1>
+            <h2 class="text-xl sm:text-2xl font-light text-teal-300">
+                Aspiring **Social Worker** and Educator
+            </h2>
+            <p class="mt-4 text-sm max-w-xl mx-auto italic">
+                Career Goal: To become a successful person, social worker, and secure a good and suitable job according to my profile.
+            </p>
+        </header>
+
+        <!-- Main Content Grid -->
+        <div class="space-y-8">
+
+            <!-- 1. Personal & Contact Information -->
+            <section class="section-card">
+                <h3 class="text-2xl font-bold primary-color mb-4 border-b pb-2">Contact & Personal Details</h3>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-x-8 gap-y-4 text-sm">
+                    <!-- Contact Details -->
+                    <div>
+                        <p><strong class="font-medium">Contact No:</strong> <span id="contact-number">0000000000</span></p>
+                        <p class="flex items-center space-x-2">
+                            <strong class="font-medium">Email:</strong> 
+                            <span id="email-address">heeralalssc@gmail.com</span>
+                            <button id="copyEmailBtn" class="primary-bg text-white px-2 py-0.5 rounded-full text-xs font-semibold hover:bg-teal-700 transition duration-150">
+                                Copy
+                            </button>
+                        </p>
+                        <p id="copyMessage" class="text-xs text-green-600 mt-1 hidden">Copied!</p>
+                    </div>
+                    
+                    <!-- Personal Details -->
+                    <div>
+                        <p><strong class="font-medium">Nationality:</strong> Indian</p>
+                        <p><strong class="font-medium">Gender:</strong> Male</p>
+                        <p><strong class="font-medium">Date of Birth:</strong> 0/0/0000</p>
+                    </div>
+                    
+                    <div class="md:col-span-2">
+                        <p><strong class="font-medium">Father's Name:</strong> MR.</p>
+                        <p><strong class="font-medium">Mother's Name:</strong> MRS.</p>
+                    </div>
+                    
+                    <!-- Address -->
+                    <div class="md:col-span-2">
+                        <p><strong class="font-medium">Permanent Address:</strong> village –- post—district state</p>
+                        <p><strong class="font-medium">Address for Communication:</strong> village –- post—district state</p>
+                    </div>
+                    
+                    <!-- Hobbies & Languages -->
+                    <div class="md:col-span-2 mt-4 pt-4 border-t">
+                        <p><strong class="font-medium">Hobbies:</strong> Watching and playing cricket, reading books.</p>
+                        <p><strong class="font-medium">Languages Spoken (Multilingual):</strong> Hindi, English, Brij, Rajasthani, and other regional languages.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 2. Educational Qualification -->
+            <section class="section-card">
+                <h3 class="text-2xl font-bold primary-color mb-4 border-b pb-2">Educational Qualification</h3>
+                <ol class="space-y-4">
+                    <!-- B.Ed. (Current) -->
+                    <li class="border-l-4 border-yellow-500 pl-4">
+                        <p class="font-semibold text-lg">B.Ed. (Pursuing)</p>
+                        <p class="text-sm">English Language | Department of Education, **University of Delhi**</p>
+                        <p class="text-xs text-gray-500">Currently Enrolled</p>
+                    </li>
+                    <!-- Graduation -->
+                    <li class="border-l-4 border-teal-500 pl-4">
+                        <p class="font-semibold text-lg">Graduation (B.A.)</p>
+                        <p class="text-sm">History, Political Science, and English Literature</p>
+                        <p class="text-xs text-gray-500">59.33% in 2025 | Maharaja Surajmal Brij University, Bharatpur</p>
+                    </li>
+                    <!-- Intermediate -->
+                    <li class="border-l-4 border-teal-500 pl-4">
+                        <p class="font-semibold text-lg">Intermediate (12th Grade)</p>
+                        <p class="text-sm">90.60% in 2022 | Senior Secondary School Baroda Bayana, RBSE</p>
+                    </li>
+                    <!-- Matriculation -->
+                    <li class="border-l-4 border-teal-500 pl-4">
+                        <p class="font-semibold text-lg">Matriculation (10th Grade)</p>
+                        <p class="text-sm">72.33% in 2020 | State Blind School Aganwa Jodhpur, RBSE</p>
+                    </li>
+                </ol>
+            </section>
+
+            <!-- 3. Professional Qualification -->
+            <section class="section-card">
+                <h3 class="text-2xl font-bold primary-color mb-4 border-b pb-2">Professional Qualification</h3>
+                <ul class="list-disc list-inside space-y-2 ml-4">
+                    <li class="text-sm"><strong class="font-medium">Stenographer’s Diploma</strong> in Hindi.</li>
+                    <li class="text-sm"><strong class="font-medium">1-Year Computer Course:</strong> Proficient in Microsoft Office and Internet usage.</li>
+                </ul>
+            </section>
+            
+            <!-- 4. Achievements (Collapsible Section) -->
+            <section class="section-card">
+                <button id="toggleAchievements" class="w-full text-left flex justify-between items-center text-2xl font-bold primary-color mb-4 pb-2 hover:text-teal-700 transition duration-150">
+                    <span>Achievements & Recognition</span>
+                    <span id="toggleIcon" class="text-3xl transform rotate-0 transition-transform duration-300">+</span>
+                </button>
+                
+                <div id="achievementsContent" class="hidden overflow-hidden transition-all duration-500 ease-in-out">
+                    <ul class="list-disc list-inside space-y-3 ml-4">
+                        <li class="text-base font-semibold text-gray-700">Athletics (State Level):
+                            <ul class="list-circle list-inside ml-6 font-normal text-sm space-y-1 mt-1">
+                                <li>**Gold Medal** in the 400-meter race.</li>
+                                <li>**Bronze Medal** in the 100-meter race.</li>
+                            </ul>
+                        </li>
+                        <li class="text-base font-semibold text-gray-700">Academic Honors:
+                            <ul class="list-circle list-inside ml-6 font-normal text-sm space-y-1 mt-1">
+                                <li>**School Topper** in 12th class.</li>
+                                <li>Second Topper in 10th class.</li>
+                            </ul>
+                        </li>
+                        <li class="text-base font-semibold text-gray-700">Extracurricular:
+                            <ul class="list-circle list-inside ml-6 font-normal text-sm space-y-1 mt-1">
+                                <li>Awarded **3 or 4 Trophies** at school level competitions.</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+        </div> <!-- End of Main Content Grid -->
+
+        <!-- Footer -->
+        <footer class="mt-12 text-center text-gray-500 text-sm border-t pt-6">
+            <p>&copy; 2025 HEERALAL. All rights reserved.</p>
+        </footer>
+
+        <!-- Custom Modal for Alerts (Instead of alert()) -->
+        <div id="customModal" class="hidden fixed inset-0 bg-gray-600 bg-opacity-50 flex items-center justify-center p-4 z-50">
+            <div class="bg-white rounded-lg p-6 shadow-xl w-full max-w-sm">
+                <h4 class="text-xl font-bold primary-color mb-3">Success!</h4>
+                <p id="modalMessage" class="text-gray-700 mb-4">Email copied to clipboard.</p>
+                <button onclick="closeModal()" class="w-full primary-bg text-white py-2 rounded-lg font-semibold hover:bg-teal-700 transition">
+                    OK
+                </button>
+            </div>
+        </div>
+
+    </div> <!-- End of Main Container -->
+
+    <script>
+        // --- Modal Functions ---
+        const modal = document.getElementById('customModal');
+        const modalMessage = document.getElementById('modalMessage');
+
+        function showModal(message) {
+            modalMessage.textContent = message;
+            modal.classList.remove('hidden');
+        }
+
+        function closeModal() {
+            modal.classList.add('hidden');
+        }
+
+        // --- Copy Email Function ---
+        const copyEmailBtn = document.getElementById('copyEmailBtn');
+        const emailAddress = document.getElementById('email-address').textContent;
+        const copyMessage = document.getElementById('copyMessage');
+
+        copyEmailBtn.addEventListener('click', function() {
+            // navigator.clipboard.writeText is restricted in some environments (like iframes)
+            // Using the deprecated document.execCommand('copy') as a robust fallback.
+            const tempInput = document.createElement('input');
+            tempInput.value = emailAddress.trim();
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            
+            try {
+                document.execCommand('copy');
+                // Use the custom modal instead of alert()
+                showModal('Email address (heeralalssc@gmail.com) copied to clipboard!');
+            } catch (err) {
+                console.error('Could not copy text: ', err);
+                showModal('Could not copy email automatically. Please copy it manually: ' + emailAddress.trim());
+            }
+            document.body.removeChild(tempInput);
+            
+            // Brief visual confirmation on the page (in addition to the modal)
+            copyMessage.classList.remove('hidden');
+            setTimeout(() => {
+                copyMessage.classList.add('hidden');
+            }, 2000);
+        });
+
+        // --- Toggle Achievements Function ---
+        const toggleBtn = document.getElementById('toggleAchievements');
+        const content = document.getElementById('achievementsContent');
+        const icon = document.getElementById('toggleIcon');
+
+        toggleBtn.addEventListener('click', function() {
+            const isHidden = content.classList.contains('hidden');
+
+            if (isHidden) {
+                // Show content
+                content.classList.remove('hidden');
+                icon.classList.add('rotate-45'); // Change + to x (rotated +)
+            } else {
+                // Hide content
+                content.classList.add('hidden');
+                icon.classList.remove('rotate-45'); // Change x back to +
+            }
+        });
+    </script>
+</body>
+</html>
+
